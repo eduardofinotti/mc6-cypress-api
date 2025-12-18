@@ -9,6 +9,7 @@ describe("Buscar dispositivos", () => {
         })
             .then((resposta) => {
                 expect(resposta.status).to.equal(200);
+                // melhorei o que ele pediu,
                 expect(resposta.body.id).to.equal("3");
                 expect(resposta.body.name).to.equal('Apple iPhone 12 Pro Max')
             });
